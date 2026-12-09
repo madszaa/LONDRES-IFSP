@@ -1,4 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+
 body {
+    font-family: 'Playfair Display', serif;
     background-color: rgba(7, 4, 0, 0.918);
     color: antiquewhite;
     margin: 0;
